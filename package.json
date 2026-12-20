@@ -1,9 +1,16 @@
+
 {
   "name": "koc-101",
   "version": "1.0.0",
   "private": true,
-  "description": "KOÇ 101 - browser-based multiplayer 101 Okey starter",
+  "description": "KOÇ 101 - Çok oyunculu 101 Okey",
   "main": "server.js",
-  "scripts": {"start": "node server.js", "dev": "node server.js"},
-  "dependencies": {"express": "^4.21.2", "socket.io": "^4.8.1"}
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "socket.io": "^4.8.1"
+  }
 }
